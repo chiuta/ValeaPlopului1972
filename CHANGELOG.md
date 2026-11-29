@@ -1,5 +1,11 @@
 # Jurnal de modificări — ValeaPlopului1972
 
+## 2.2.4 — 2026-11-29
+
+- Nou: în dosar, fila „Analiză & teorii”, secțiunea „Ipoteze alternative (reconstrucție speculativă)” (8 limbi): cinci ipoteze (obiect artificial de origine necunoscută, cauze obișnuite ale urmelor, măsurători fără date primare, distorsiuni ale relatării, mistificare/amplificare), fiecare cu etichetă de dovadă („atribuită, neverificată independent”, „ipoteză obișnuită, netestată aici”, „neverificabilă aici”, „speculație”). Nu sunt numite persoane; lista nu stabilește ce s-a întâmplat. Traducerile fr/it/es/pt/de/hu: traducere automată, nerevizuită de un vorbitor nativ.
+- Test static nou: `tests/ipoteze.test.mjs` (cheile în 8 limbi, fără inițialele persoanelor în secțiune, mențiunea „speculativ”).
+- Nu s-a atins: pagina de erate/retractare, drepturile desenului și varianta pentru persoane (DECIZII-AUTOR 1.4 rămân ale autorului).
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

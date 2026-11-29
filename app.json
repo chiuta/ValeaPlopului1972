@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "valeaplopului1972",
   "name": "Valea Plopului 1972 · UAP Explorer | ASFAN",
-  "version": "2.2.3",
-  "updated": "2026-11-22",
+  "version": "2.2.4",
+  "updated": "2026-11-29",
   "description": "Dosarul 3D interactiv al unei aterizări UAP raportate în România (1972) — ficțiune/speculație, neverificat independent. Model tehnic la scară 1:1, simulare aterizare, explorare interior, tururi ghidate, export video.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "valeaplopului1972.arhiva",
     "valeaplopului1972.lang"
   ],
-  "sizeBytes": 1541413,
-  "sha256": "3d3e4b8264870c5080cce5548c921fa8090d5aa7aa2796ce4b5497d488629160",
+  "sizeBytes": 1564559,
+  "sha256": "c966a67821ac7b906ae741cf40c53d2b349477a4e315f0c2473a63935c24ff57",
   "csp": {
     "present": true,
     "directives": {
