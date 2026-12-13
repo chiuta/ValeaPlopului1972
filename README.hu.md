@@ -35,14 +35,14 @@ Nincsenek hálózati kérések (CSP `connect-src 'self'` beállítással, ellen�
 ## Jogok és forrásmegjelölés
 **Nyilvános forrásokból készült rekonstrukció, függetlenül nem ellenőrizve; a megnevezett személyek hozzájárulása nélkül készült** (C.T., I.H., J.C., D.D.F.). *Reconstruction from public sources, not independently verified; made without the consent of the people named.*
 
-- **A szerző része** (kód, 3D-modellek, eredeti szövegek): MIT — a megadott licenc CSAK erre a részre vonatkozik. three.js r128: MIT.
-- **Harmadik felek részei**: a C.T. prof. / RUFOR nevéhez kötött műszaki vázlat, a `VP1972_og_image.png` kép és minden más harmadik féltől származó anyag a jogtulajdonosaiké (a jogok nincsenek megadva); az MIT licenc nem terjed ki rájuk. *Third-party materials belong to their holders; the MIT licence does not cover them.*
+- **A szerző része** (kód, 3D-modellek, eredeti szövegek): Apache-2.0 — a megadott licenc CSAK erre a részre vonatkozik. three.js r128: MIT.
+- **Harmadik felek részei**: a C.T. prof. / RUFOR nevéhez kötött műszaki vázlat, a `VP1972_og_image.png` kép és minden más harmadik féltől származó anyag a jogtulajdonosaiké (a jogok nincsenek megadva); az Apache-2.0 licenc nem terjed ki rájuk. *Third-party materials belong to their holders; the Apache-2.0 licence does not cover them.*
 - **Források**: a tárolóban csak a C.T./RUFOR-vázlat és a szerző forrásanyaga található, amelyeket az oldal idéz; az irodalomjegyzék készül. *Bibliography in progress.*
 - **Helyesbítés / visszavonás**: ha jogtulajdonos vagy említett személy vagy, és helyesbítést vagy visszavonást kérsz, írj az alexio@trom.tf címre; 7 napon belül válaszolunk. *If you are a rights holder or a named person and want a correction or removal, write to alexio@trom.tf; we reply within 7 days.*
 - A megjegyzés látható az alkalmazásban (a menü lábléce, a „Jogok és forrásmegjelölés” panel a Model3D-ben, a „Jogok” gomb az Interior3D-ben).
 
 ## Licenc
-MIT a szerző kódjára, a fejlécek szerint; a three.js MIT licencű (a megjegyzés megmaradt a fájlokban). Lásd: `LICENSE`.
+Apache-2.0 a szerző kódjára, a fejlécek szerint; a three.js MIT licencű (a megjegyzés megmaradt a fájlokban). Lásd: `LICENSE`.
 
 Audit: 2026-10-10 (3. kör: jogok és forrásmegjelölés)
 

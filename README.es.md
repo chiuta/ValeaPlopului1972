@@ -35,14 +35,14 @@ Sin solicitudes de red (CSP con `connect-src 'self'`, verificado: 0 solicitudes 
 ## Derechos y atribución
 **Reconstrucción a partir de fuentes públicas, no verificada de forma independiente; realizada sin el consentimiento de las personas nombradas** (C.T., I.H., J.C., D.D.F.). *Reconstruction from public sources, not independently verified; made without the consent of the people named.*
 
-- **Parte del autor** (código, modelos 3D, textos originales): MIT — la licencia declarada se aplica SOLO a esta parte. three.js r128: MIT.
-- **Partes de terceros**: el croquis técnico atribuido al prof. C.T. / RUFOR, la imagen `VP1972_og_image.png` y cualquier otro material de terceros pertenecen a sus titulares (derechos sin especificar); la licencia MIT no los cubre. *Third-party materials belong to their holders; the MIT licence does not cover them.*
+- **Parte del autor** (código, modelos 3D, textos originales): Apache-2.0 — la licencia declarada se aplica SOLO a esta parte. three.js r128: MIT.
+- **Partes de terceros**: el croquis técnico atribuido al prof. C.T. / RUFOR, la imagen `VP1972_og_image.png` y cualquier otro material de terceros pertenecen a sus titulares (derechos sin especificar); la licencia Apache-2.0 no los cubre. *Third-party materials belong to their holders; the Apache-2.0 licence does not cover them.*
 - **Fuentes**: en el repositorio solo están el croquis C.T./RUFOR y el material de origen del autor, citados en la página; bibliografía en curso de elaboración. *Bibliography in progress.*
 - **Rectificación / retirada**: si eres titular de derechos o una persona mencionada y deseas una corrección o la retirada, escribe a alexio@trom.tf; respondemos en 7 días. *If you are a rights holder or a named person and want a correction or removal, write to alexio@trom.tf; we reply within 7 days.*
 - La nota es visible en la aplicación (pie del menú, panel «Derechos y atribución» en Model3D, botón «Derechos» en Interior3D).
 
 ## Licencia
-MIT para el código del autor, según las cabeceras; three.js es MIT (nota conservada en los archivos). Consulta `LICENSE`.
+Apache-2.0 para el código del autor, según las cabeceras; three.js es MIT (nota conservada en los archivos). Consulta `LICENSE`.
 
 Auditoría: 2026-10-10 (ronda 3: derechos y atribución)
 

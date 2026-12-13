@@ -35,14 +35,14 @@ Keine Netzwerkanfragen (CSP mit `connect-src 'self'`, geprüft: 0 externe Anfrag
 ## Rechte und Quellenangabe
 **Rekonstruktion aus öffentlichen Quellen, nicht unabhängig überprüft; ohne Einwilligung der genannten Personen erstellt** (C.T., I.H., J.C., D.D.F.). *Reconstruction from public sources, not independently verified; made without the consent of the people named.*
 
-- **Teil des Autors** (Code, 3D-Modelle, Originaltexte): MIT — die erklärte Lizenz gilt NUR für diesen Teil. three.js r128: MIT.
-- **Teile Dritter**: Die Prof. C.T. / RUFOR zugeschriebene technische Skizze, das Bild `VP1972_og_image.png` und jedes andere Drittmaterial gehören ihren Inhabern (Rechte nicht angegeben); die MIT-Lizenz deckt sie nicht ab. *Third-party materials belong to their holders; the MIT licence does not cover them.*
+- **Teil des Autors** (Code, 3D-Modelle, Originaltexte): Apache-2.0 — die erklärte Lizenz gilt NUR für diesen Teil. three.js r128: MIT.
+- **Teile Dritter**: Die Prof. C.T. / RUFOR zugeschriebene technische Skizze, das Bild `VP1972_og_image.png` und jedes andere Drittmaterial gehören ihren Inhabern (Rechte nicht angegeben); die Apache-2.0-Lizenz deckt sie nicht ab. *Third-party materials belong to their holders; the Apache-2.0 licence does not cover them.*
 - **Quellen**: Im Repository befinden sich nur die Skizze von C.T./RUFOR und das Quellmaterial des Autors, die auf der Seite zitiert werden; Bibliografie in Arbeit. *Bibliography in progress.*
 - **Berichtigung / Rücknahme**: Wenn du Rechteinhaber oder eine erwähnte Person bist und eine Berichtigung oder Rücknahme wünschst, schreibe an alexio@trom.tf; wir antworten innerhalb von 7 Tagen. *If you are a rights holder or a named person and want a correction or removal, write to alexio@trom.tf; we reply within 7 days.*
 - Der Hinweis ist in der App sichtbar (Fußzeile des Menüs, Feld „Rechte und Quellenangabe“ in Model3D, Schaltfläche „Rechte“ in Interior3D).
 
 ## Lizenz
-MIT für den Code des Autors, gemäß den Headern; three.js ist MIT (Hinweis in den Dateien beibehalten). Siehe `LICENSE`.
+Apache-2.0 für den Code des Autors, gemäß den Headern; three.js ist MIT (Hinweis in den Dateien beibehalten). Siehe `LICENSE`.
 
 Audit: 2026-10-10 (Runde 3: Rechte und Quellenangabe)
 

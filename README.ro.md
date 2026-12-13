@@ -35,8 +35,8 @@ Fără cereri de rețea (CSP cu `connect-src 'self'`, verificat: 0 cereri extern
 ## Drepturi și atribuire
 **Reconstituire din surse publice, neverificată independent; fără acord al persoanelor numite** (C.T., I.H., J.C., D.D.F.). *Reconstruction from public sources, not independently verified; made without the consent of the people named.*
 
-- **Partea autorului** (cod, modele 3D, texte originale): MIT — licența declarată se aplică DOAR acestei părți. three.js r128: MIT.
-- **Părți ale terților**: schița tehnică atribuită prof. C.T. / RUFOR, imaginea `VP1972_og_image.png` și orice alt material terț sunt ale titularilor (drepturi nespecificate); licența MIT nu le acoperă. *Third-party materials belong to their holders; the MIT licence does not cover them.*
+- **Partea autorului** (cod, modele 3D, texte originale): Apache-2.0 — licența declarată se aplică DOAR acestei părți. three.js r128: MIT.
+- **Părți ale terților**: schița tehnică atribuită prof. C.T. / RUFOR, imaginea `VP1972_og_image.png` și orice alt material terț sunt ale titularilor (drepturi nespecificate); licența Apache-2.0 nu le acoperă. *Third-party materials belong to their holders; the Apache-2.0 licence does not cover them.*
 - **Surse**: în repo există doar schița C.T./RUFOR și materialul-sursă al autorului, citate în pagină; bibliografie în curs de completare. *Bibliography in progress.*
 - **Rectificare / retragere**: dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea, scrie la alexio@trom.tf; răspundem în 7 zile. *If you are a rights holder or a named person and want a correction or removal, write to alexio@trom.tf; we reply within 7 days.*
 - Nota este vizibilă în aplicație (subsolul meniului, panoul „Drepturi și atribuire" din Model3D, butonul „Drepturi" din Interior3D).
@@ -50,7 +50,7 @@ Toate numele persoanelor reale au fost înlocuite cu **inițiale**, consecvent �
 - Testul `tests/anonimizare.test.mjs`: nicio apariție a numelor originale în fișierele text; păstrează doar amprente SHA-256 ale unor token-uri normalizate de nume de familie, nu numele.
 
 ## Licență
-MIT pentru codul autorului, conform antetelor; three.js este MIT (notă păstrată în fișiere). Vezi `LICENSE`.
+Apache-2.0 pentru codul autorului, conform antetelor; three.js este MIT (notă păstrată în fișiere). Vezi `LICENSE`.
 
 Audit: 2026-10-10 (rundă 3: drepturi și atribuire)
 

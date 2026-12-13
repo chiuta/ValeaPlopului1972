@@ -35,8 +35,8 @@ No network requests (CSP with `connect-src 'self'`, verified: 0 external request
 ## Rights and attribution
 **Reconstruction from public sources, not independently verified; made without the consent of the people named** (C.T., I.H., J.C., D.D.F.).
 
-- **The author's part** (code, 3D models, original texts): MIT — the declared license applies ONLY to this part. three.js r128: MIT.
-- **Third-party parts**: the technical sketch attributed to Prof. C.T. / RUFOR, the image `VP1972_og_image.png` and any other third-party material belong to their holders (rights unspecified); the MIT license does not cover them.
+- **The author's part** (code, 3D models, original texts): Apache-2.0 — the declared license applies ONLY to this part. three.js r128: MIT.
+- **Third-party parts**: the technical sketch attributed to Prof. C.T. / RUFOR, the image `VP1972_og_image.png` and any other third-party material belong to their holders (rights unspecified); the Apache-2.0 license does not cover them.
 - **Sources**: the repo contains only the C.T./RUFOR sketch and the author's source material, cited in the page; bibliography in progress.
 - **Correction / withdrawal**: if you are a rights holder or a person mentioned and want a correction or withdrawal, write to alexio@trom.tf; we reply within 7 days.
 - The note is visible in the app (menu footer, the "Rights and attribution" panel in Model3D, the "Rights" button in Interior3D).
@@ -50,7 +50,7 @@ All real persons' names were replaced by **initials**, consistently on all three
 - Test `tests/anonimizare.test.mjs`: no occurrence of the original names in any text file; it stores only SHA-256 hashes of normalised surname tokens, not the names themselves.
 
 ## License
-MIT for the author's code, per the headers; three.js is MIT (note kept in the files). See `LICENSE`.
+Apache-2.0 for the author's code, per the headers; three.js is MIT (note kept in the files). See `LICENSE`.
 
 Audit: 2026-10-10 (round 3: rights and attribution)
 
