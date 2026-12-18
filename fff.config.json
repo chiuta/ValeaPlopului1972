@@ -1,3 +1,6 @@
 {
-  "bundleKeys": ["vp1972_lang", "vp1972_a11y_v1"]
+ "bundleKeys": [
+  "vp1972_lang",
+  "vp1972_a11y_v1"
+ ]
 }

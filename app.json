@@ -16,8 +16,8 @@
     "valeaplopului1972.arhiva",
     "valeaplopului1972.lang"
   ],
-  "sizeBytes": 1564544,
-  "sha256": "12be5bab7423171c97137bb27f2878961385f6c4612734af4035a1cee2ce743f",
+  "sizeBytes": 1593948,
+  "sha256": "89b43cc2372da911d7a465040e876b9dc16bf1544c48b19386f7bb356e34e9ba",
   "csp": {
     "present": true,
     "directives": {
@@ -65,6 +65,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -84,6 +85,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
